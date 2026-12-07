@@ -1,0 +1,6 @@
+{
+  "name": "BIFEPS Young Professionals Program (YPP) | South Sudan",
+  "description": "Official digital portal for the Young Professionals Program (YPP) under BIFEPS, funded by the World Bank and coordinated by MoPS&HRD in South Sudan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
